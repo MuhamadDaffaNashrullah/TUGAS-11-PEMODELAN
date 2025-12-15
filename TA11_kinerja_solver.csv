@@ -1,0 +1,7 @@
+Metode,Waktu (detik),nfev/steps,Status,Label
+Euler (manual),,4,Gagal: divergen (|y| > 1000000.0),Gagal
+RK4 (manual),,1,Gagal: divergen (|y| > 1000000.0),Gagal
+RK45 (solve_ivp),17.03458261489868,729668,The solver successfully reached the end of the integration interval.,Berhasil
+Radau (solve_ivp),0.09798383712768555,1483,The solver successfully reached the end of the integration interval.,Berhasil
+BDF (solve_ivp),0.06401348114013672,895,The solver successfully reached the end of the integration interval.,Berhasil
+LSODA (solve_ivp),0.010996580123901367,1008,The solver successfully reached the end of the integration interval.,Berhasil
